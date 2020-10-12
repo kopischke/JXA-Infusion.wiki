@@ -825,109 +825,109 @@ Type: [object][86]
 
 [75]: #properties-9
 
-[76]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L10-L10 "Source code on GitHub"
+[76]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L10-L10 "Source code on GitHub"
 
-[77]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L37-L51 "Source code on GitHub"
+[77]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L37-L51 "Source code on GitHub"
 
 [78]: #testingcallback
 
 [79]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/TypeError
 
-[80]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L66-L80 "Source code on GitHub"
+[80]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L66-L80 "Source code on GitHub"
 
-[81]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L91-L104 "Source code on GitHub"
+[81]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L91-L104 "Source code on GitHub"
 
-[82]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L114-L128 "Source code on GitHub"
+[82]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L114-L128 "Source code on GitHub"
 
 [83]: #array
 
-[84]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L138-L144 "Source code on GitHub"
+[84]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L138-L144 "Source code on GitHub"
 
-[85]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L157-L176 "Source code on GitHub"
+[85]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L157-L176 "Source code on GitHub"
 
 [86]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
 
-[87]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L186-L198 "Source code on GitHub"
+[87]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L186-L198 "Source code on GitHub"
 
-[88]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L220-L235 "Source code on GitHub"
+[88]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L220-L235 "Source code on GitHub"
 
 [89]: #deduplicatingcallback
 
-[90]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L16-L22 "Source code on GitHub"
+[90]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L16-L22 "Source code on GitHub"
 
 [91]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
 
 [92]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
 
-[93]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Array.jxa#L200-L206 "Source code on GitHub"
+[93]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Array.jxa#L200-L206 "Source code on GitHub"
 
 [94]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
 
-[95]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L16-L16 "Source code on GitHub"
+[95]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L16-L16 "Source code on GitHub"
 
-[96]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L120-L127 "Source code on GitHub"
+[96]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L120-L127 "Source code on GitHub"
 
 [97]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
 
-[98]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L137-L143 "Source code on GitHub"
+[98]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L137-L143 "Source code on GitHub"
 
-[99]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L153-L159 "Source code on GitHub"
+[99]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L153-L159 "Source code on GitHub"
 
-[100]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L172-L180 "Source code on GitHub"
+[100]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L172-L180 "Source code on GitHub"
 
 [101]: #path
 
-[102]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L191-L198 "Source code on GitHub"
+[102]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L191-L198 "Source code on GitHub"
 
-[103]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L260-L304 "Source code on GitHub"
+[103]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L260-L304 "Source code on GitHub"
 
-[104]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L315-L322 "Source code on GitHub"
+[104]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L315-L322 "Source code on GitHub"
 
-[105]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L336-L358 "Source code on GitHub"
+[105]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L336-L358 "Source code on GitHub"
 
 [106]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
 
-[107]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L368-L374 "Source code on GitHub"
+[107]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L368-L374 "Source code on GitHub"
 
-[108]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L385-L396 "Source code on GitHub"
+[108]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L385-L396 "Source code on GitHub"
 
-[109]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L407-L418 "Source code on GitHub"
+[109]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L407-L418 "Source code on GitHub"
 
-[110]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L428-L434 "Source code on GitHub"
+[110]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L428-L434 "Source code on GitHub"
 
-[111]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L445-L452 "Source code on GitHub"
+[111]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L445-L452 "Source code on GitHub"
 
-[112]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L463-L470 "Source code on GitHub"
+[112]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L463-L470 "Source code on GitHub"
 
-[113]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L496-L507 "Source code on GitHub"
+[113]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L496-L507 "Source code on GitHub"
 
-[114]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L32-L37 "Source code on GitHub"
+[114]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L32-L37 "Source code on GitHub"
 
-[115]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L48-L53 "Source code on GitHub"
+[115]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L48-L53 "Source code on GitHub"
 
-[116]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L64-L73 "Source code on GitHub"
+[116]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L64-L73 "Source code on GitHub"
 
-[117]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L84-L88 "Source code on GitHub"
+[117]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L84-L88 "Source code on GitHub"
 
-[118]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/Path.jxa#L100-L110 "Source code on GitHub"
+[118]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/Path.jxa#L100-L110 "Source code on GitHub"
 
-[119]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L10-L10 "Source code on GitHub"
+[119]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L10-L10 "Source code on GitHub"
 
-[120]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L25-L31 "Source code on GitHub"
+[120]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L25-L31 "Source code on GitHub"
 
 [121]: http://stackoverflow.com/a/33050945/990363
 
-[122]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L42-L48 "Source code on GitHub"
+[122]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L42-L48 "Source code on GitHub"
 
 [123]: http://stackoverflow.com/a/6969486/990363
 
-[124]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L65-L71 "Source code on GitHub"
+[124]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L65-L71 "Source code on GitHub"
 
 [125]: #nsrange
 
-[126]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L87-L93 "Source code on GitHub"
+[126]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L87-L93 "Source code on GitHub"
 
-[127]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L113-L151 "Source code on GitHub"
+[127]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L113-L151 "Source code on GitHub"
 
 [128]: #stringtocapitalizedform
 
@@ -935,6 +935,6 @@ Type: [object][86]
 
 [130]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/RangeError
 
-[131]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L163-L170 "Source code on GitHub"
+[131]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L163-L170 "Source code on GitHub"
 
-[132]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Injections/String.jxa#L50-L55 "Source code on GitHub"
+[132]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Injections/String.jxa#L50-L55 "Source code on GitHub"

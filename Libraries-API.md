@@ -91,47 +91,48 @@
         -   [Parameters][87]
     -   [versionCompare][88]
         -   [Parameters][89]
--   [TextFile][90]
-    -   [read][91]
-        -   [Parameters][92]
-    -   [write][93]
-        -   [Parameters][94]
-    -   [encoding][95]
-        -   [Parameters][96]
--   [TextParser][97]
-    -   [constants][98]
-    -   [language][99]
-        -   [Parameters][100]
-    -   [tokenizers][101]
-        -   [Parameters][102]
-    -   [tokenize][103]
-        -   [Parameters][104]
-    -   [extractAddresses][105]
-        -   [Parameters][106]
-    -   [extractDates][107]
-        -   [Parameters][108]
-    -   [extractPhoneNumbers][109]
-        -   [Parameters][110]
-    -   [extractTransitInfo][111]
-        -   [Parameters][112]
--   [TextParserConstants][113]
-    -   [Properties][114]
--   [Token][115]
-    -   [Properties][116]
--   [AddressMatch][117]
-    -   [Properties][118]
--   [DateMatch][119]
-    -   [Properties][120]
--   [LinkMatch][121]
-    -   [Properties][122]
--   [PhoneNumberMatch][123]
-    -   [Properties][124]
--   [TransitInfoMatch][125]
-    -   [Properties][126]
+        -   [Examples][90]
+-   [TextFile][91]
+    -   [read][92]
+        -   [Parameters][93]
+    -   [write][94]
+        -   [Parameters][95]
+    -   [encoding][96]
+        -   [Parameters][97]
+-   [TextParser][98]
+    -   [constants][99]
+    -   [language][100]
+        -   [Parameters][101]
+    -   [tokenizers][102]
+        -   [Parameters][103]
+    -   [tokenize][104]
+        -   [Parameters][105]
+    -   [extractAddresses][106]
+        -   [Parameters][107]
+    -   [extractDates][108]
+        -   [Parameters][109]
+    -   [extractPhoneNumbers][110]
+        -   [Parameters][111]
+    -   [extractTransitInfo][112]
+        -   [Parameters][113]
+-   [TextParserConstants][114]
+    -   [Properties][115]
+-   [Token][116]
+    -   [Properties][117]
+-   [AddressMatch][118]
+    -   [Properties][119]
+-   [DateMatch][120]
+    -   [Properties][121]
+-   [LinkMatch][122]
+    -   [Properties][123]
+-   [PhoneNumberMatch][124]
+    -   [Properties][125]
+-   [TransitInfoMatch][126]
+    -   [Properties][127]
 
 ## CLI
 
-[Libraries/CLI.jxa:13-13][127]
+[Libraries/CLI.jxa:13-13][128]
 
 **macOS native command line functionality.**
 
@@ -145,45 +146,45 @@ Because `app.doShellScript` doesn’t really cut it.
 
 ### runTask
 
-[Libraries/CLI.jxa:66-102][128]
+[Libraries/CLI.jxa:66-102][129]
 
 Synchronous command line task running based on NSTask:
 no quoting needed, no expansion of shell variables happening.
 Note `NSTask.currentDirectoryPath`, `NSTask.launchPath` and `NSTask.launch`
-are deprecated as of macOS 10.13. See [https://stackoverflow.com/a/47315339][129]
+are deprecated as of macOS 10.13. See [https://stackoverflow.com/a/47315339][130]
 for the NSURL based replacement API used here.
 
 #### Parameters
 
--   `what` **([string][130] | Path)** Path to the task executable to launch.
--   `args` **([string][130] \| [Array][131]&lt;[string][130]>)?** Argument(s) to pass to the executable,
+-   `what` **([string][131] | Path)** Path to the task executable to launch.
+-   `args` **([string][131] \| [Array][132]&lt;[string][131]>)?** Argument(s) to pass to the executable,
     one array element per shell word.
--   `options` **[object][132]?** Options for handling the task launch.
-    -   `options.pwd` **([string][130] | Path)?** Working directory for the task.
-    -   `options.env` **[object][132]?** Environment to set for the task.
-    -   `options.input` **[string][130]?** Data to pipe into stdin.
+-   `options` **[object][133]?** Options for handling the task launch.
+    -   `options.pwd` **([string][131] | Path)?** Working directory for the task.
+    -   `options.env` **[object][133]?** Environment to set for the task.
+    -   `options.input` **[string][131]?** Data to pipe into stdin.
 
 
--   Throws **[Error][133]** NSTask launch errors.
+-   Throws **[Error][134]** NSTask launch errors.
 
-Returns **[TaskResult][134]** The task execution result.
+Returns **[TaskResult][135]** The task execution result.
 
 ### which
 
-[Libraries/CLI.jxa:116-126][135]
+[Libraries/CLI.jxa:116-126][136]
 
 Locate an executable using `which`.
 
 #### Parameters
 
--   `what` **[string][130]** The executable to look for.
--   `options` **[object][132]?** Options affecting `which` behaviour.
-    -   `options.quiet` **[boolean][136]** Return a boolean indicating search success. (optional, default `false`)
+-   `what` **[string][131]** The executable to look for.
+-   `options` **[object][133]?** Options affecting `which` behaviour.
+    -   `options.quiet` **[boolean][137]** Return a boolean indicating search success. (optional, default `false`)
 
 
--   Throws **[Error][133]** If `what` could not be located and `options.quiet` is falsy.
+-   Throws **[Error][134]** If `what` could not be located and `options.quiet` is falsy.
 
-Returns **([string][130] \| [boolean][136])** The path to the located executable,
+Returns **([string][131] \| [boolean][137])** The path to the located executable,
 or whether it is found, depending on `options.quiet`.
 
 **Meta**
@@ -192,21 +193,21 @@ or whether it is found, depending on `options.quiet`.
 
 ## TaskResult
 
-[Libraries/CLI.jxa:66-102][137]
+[Libraries/CLI.jxa:66-102][138]
 
 Task result object.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `outText` **[string][130]** The standard output of the task.
--   `errText` **[string][130]** The standard error of the task.
--   `exitCode` **[number][138]** The task’s exit code.
+-   `outText` **[string][131]** The standard output of the task.
+-   `errText` **[string][131]** The standard error of the task.
+-   `exitCode` **[number][139]** The task’s exit code.
 
 ## FileManager
 
-[Libraries/FileManager.jxa:13-13][139]
+[Libraries/FileManager.jxa:13-13][140]
 
 **macOS native file system item handling.**
 
@@ -221,21 +222,21 @@ and the Finder is both limited and noisy (“sproing”).
 
 ### copy
 
-[Libraries/FileManager.jxa:53-68][140]
+[Libraries/FileManager.jxa:53-68][141]
 
 Copy a file system item, bypassing the Finder.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item to copy.
--   `target` **([string][130] | Path)** Path to the location to copy the item to.
+-   `path` **([string][131] | Path)** Path to the file system item to copy.
+-   `target` **([string][131] | Path)** Path to the location to copy the item to.
     If this is a directory, the item will be copied to it under its original name;
     if not, the item is copied to the full path specification.
--   `options` **[object][132]?** Copy operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `options` **[object][133]?** Copy operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs copying the item, unless `options.quiet` is truthy.
+-   Throws **[Error][134]** When an error occurs copying the item, unless `options.quiet` is truthy.
 
 Returns **Path?** The path to the copied item, or `undefined` on
 failure with `options.quiet` set.
@@ -246,21 +247,21 @@ failure with `options.quiet` set.
 
 ### move
 
-[Libraries/FileManager.jxa:85-100][141]
+[Libraries/FileManager.jxa:85-100][142]
 
 Move a file system item, bypassing the Finder.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item to move.
--   `target` **([string][130] | Path)** Path to the location to move the item to.
+-   `path` **([string][131] | Path)** Path to the file system item to move.
+-   `target` **([string][131] | Path)** Path to the location to move the item to.
     If this is a directory, the item will be copied to it under its original name;
     if not, the item is moved to the full path specification.
--   `options` **[object][132]?** Move operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `options` **[object][133]?** Move operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs moving the item,
+-   Throws **[Error][134]** When an error occurs moving the item,
     unless `options.quiet` is truthy.
 
 Returns **Path?** The path to the moved item, or `undefined` on
@@ -268,7 +269,7 @@ failure with `options.quiet` set.
 
 ### rename
 
-[Libraries/FileManager.jxa:118-136][142]
+[Libraries/FileManager.jxa:118-136][143]
 
 Rename a file system item, bypassing the Finder.
 Name and extension are handled separately; where they are `null`ed, the values
@@ -276,14 +277,14 @@ from the source item are used (omitting both will make renaming a no-op).
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item to rename.
--   `name` **[string][130]?** New name of the item (does not include the extension).
--   `extension` **[string][130]?** New extension of the item.
--   `options` **[object][132]?** Move operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `path` **([string][131] | Path)** Path to the file system item to rename.
+-   `name` **[string][131]?** New name of the item (does not include the extension).
+-   `extension` **[string][131]?** New extension of the item.
+-   `options` **[object][133]?** Move operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs renaming the item,
+-   Throws **[Error][134]** When an error occurs renaming the item,
     unless `options.quiet` is truthy.
 
 Returns **Path?** The path to the renamed item, or `undefined` on
@@ -291,61 +292,61 @@ failure with `options.quiet` set.
 
 ### remove
 
-[Libraries/FileManager.jxa:150-160][143]
+[Libraries/FileManager.jxa:150-160][144]
 
 Delete a file system item, bypassing the macOS trash.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item to delete.
--   `options` **[object][132]?** Removal operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `path` **([string][131] | Path)** Path to the file system item to delete.
+-   `options` **[object][133]?** Removal operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs removing the item,
+-   Throws **[Error][134]** When an error occurs removing the item,
     unless `options.quiet` is truthy.
 
-Returns **[boolean][136]?** Success of the operation;
+Returns **[boolean][137]?** Success of the operation;
 note `false` is only returned on failure if `options.quiet` is set.
 
 ### trash
 
-[Libraries/FileManager.jxa:174-184][144]
+[Libraries/FileManager.jxa:174-184][145]
 
 Puts a file system item into the macOS trash, bypassing the Finder.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item to delete.
--   `options` **[object][132]?** Trash operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `path` **([string][131] | Path)** Path to the file system item to delete.
+-   `options` **[object][133]?** Trash operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs trashing the item,
+-   Throws **[Error][134]** When an error occurs trashing the item,
     unless `options.quiet` is truthy.
 
-Returns **[boolean][136]** Success of the operation;
+Returns **[boolean][137]** Success of the operation;
 note `false` is only returned on failure if `options.quiet` is set.
 
 ### alias
 
-[Libraries/FileManager.jxa:203-223][145]
+[Libraries/FileManager.jxa:203-223][146]
 
--   **See**: [https://stackoverflow.com/a/17923494/990363][146]
+-   **See**: [https://stackoverflow.com/a/17923494/990363][147]
 
 Create a Finder alias to a file system item.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item the alias will point to.
--   `target` **([string][130] | Path)** Path to the alias. If this is a directory,
+-   `path` **([string][131] | Path)** Path to the file system item the alias will point to.
+-   `target` **([string][131] | Path)** Path to the alias. If this is a directory,
     the alias will created there under the original item's name;
     if not, the alias will be created with the full path specification.
--   `options` **[object][132]?** Alias operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `options` **[object][133]?** Alias operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs aliasing the item,
+-   Throws **[Error][134]** When an error occurs aliasing the item,
     unless `options.quiet` is truthy.
 
 Returns **Path?** The path to the created alias, or `undefined` on
@@ -354,23 +355,23 @@ note `false` is only returned on `options.quiet`.
 
 ### link
 
-[Libraries/FileManager.jxa:241-256][147]
+[Libraries/FileManager.jxa:241-256][148]
 
--   **See**: [https://stackoverflow.com/a/17923494/990363][146]
+-   **See**: [https://stackoverflow.com/a/17923494/990363][147]
 
 Create a symbolic link to a file system item.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file system item the link will point to.
--   `target` **([string][130] | Path)** Path to the alias. If this is a directory,
+-   `path` **([string][131] | Path)** Path to the file system item the link will point to.
+-   `target` **([string][131] | Path)** Path to the alias. If this is a directory,
     the link will created there under the original item's name;
     if not, the alias will be created with the full path specification.
--   `options` **[object][132]?** Alias operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` on error (optional, default `false`)
+-   `options` **[object][133]?** Alias operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` on error (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs linking the item,
+-   Throws **[Error][134]** When an error occurs linking the item,
     unless `options.quiet` is truthy.
 
 Returns **Path?** The path to the created symlink, or `undefined` on
@@ -378,46 +379,46 @@ failure with `options.quiet` set.
 
 ### listDirectory
 
-[Libraries/FileManager.jxa:270-283][148]
+[Libraries/FileManager.jxa:270-283][149]
 
 List the file system contents of a directory.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Full path of the directory to list.
--   `options` **[object][132]?** List operation options.
-    -   `options.hidden` **[boolean][136]** Show hidden file system items. (optional, default `false`)
-    -   `options.quiet` **[boolean][136]** Return an empty Array on error. (optional, default `false`)
+-   `path` **([string][131] | Path)** Full path of the directory to list.
+-   `options` **[object][133]?** List operation options.
+    -   `options.hidden` **[boolean][137]** Show hidden file system items. (optional, default `false`)
+    -   `options.quiet` **[boolean][137]** Return an empty Array on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs listing the directory contents,
+-   Throws **[Error][134]** When an error occurs listing the directory contents,
     unless `options.quiet` is truthy.
 
-Returns **[Array][131]&lt;Path>** The directory contents.
+Returns **[Array][132]&lt;Path>** The directory contents.
 
 ### makeDirectory
 
-[Libraries/FileManager.jxa:298-310][149]
+[Libraries/FileManager.jxa:298-310][150]
 
 Create a directory.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the directory to create.
--   `options` **[object][132]?** Creation operation options.
-    -   `options.intermediates` **[boolean][136]** Return `false` error (optional, default `false`)
-    -   `options.quiet` **[boolean][136]** Return `false` on error (optional, default `false`)
+-   `path` **([string][131] | Path)** Path to the directory to create.
+-   `options` **[object][133]?** Creation operation options.
+    -   `options.intermediates` **[boolean][137]** Return `false` error (optional, default `false`)
+    -   `options.quiet` **[boolean][137]** Return `false` on error (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs creating the directory,
+-   Throws **[Error][134]** When an error occurs creating the directory,
     unless `options.quiet` is truthy.
 
-Returns **[boolean][136]** Success of the operation;
+Returns **[boolean][137]** Success of the operation;
 note `false` is only returned on `options.quiet`.
 
 ### getProperties
 
-[Libraries/FileManager.jxa:363-424][150]
+[Libraries/FileManager.jxa:363-424][151]
 
 Get a file system item’s properties.
 Note we cannot include the access and addition dates of an item because
@@ -427,64 +428,64 @@ has no API to access these dates.
 
 #### Parameters
 
--   `path` **(Path | [string][130])** The path to the file system item to retrieve
+-   `path` **(Path | [string][131])** The path to the file system item to retrieve
     the properties information about.
 
 
--   Throws **[Error][133]** When the properties of the item cannot be retrieved.
+-   Throws **[Error][134]** When the properties of the item cannot be retrieved.
 
-Returns **[FSPropertiesObject][151]** The file system item’s properties.
+Returns **[FSPropertiesObject][152]** The file system item’s properties.
 
 ## FSOwnerObject
 
-[Libraries/FileManager.jxa:363-424][152]
+[Libraries/FileManager.jxa:363-424][153]
 
 Owner information for a file system item.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `id` **[number][138]** The owner ID.
--   `name` **[number][138]** The owner name.
+-   `id` **[number][139]** The owner ID.
+-   `name` **[number][139]** The owner name.
 
 ## FSPropertiesObject
 
-[Libraries/FileManager.jxa:363-424][153]
+[Libraries/FileManager.jxa:363-424][154]
 
 Properties of a file system item.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `owner` **[FSOwnerObject][154]** The user owning the item.
--   `group` **[FSOwnerObject][154]** The group owning the item.
--   `permissions` **[number][138]** The POSIX permissions mask of the item.
--   `fileSize` **[number][138]** The size of the item, in bytes (does not include folder contents).
--   `extendedAttributes` **[object][132]** Extended file system attributes of the item.
--   `isDirectory` **[boolean][136]** Is the item a directory?
--   `isPackage` **[boolean][136]** Is the item a macOS package?
--   `isFile` **[boolean][136]** Is the item a regular file?
--   `isAlias` **[boolean][136]** Is the item a Finder alias?
--   `isSymlink` **[boolean][136]** Is the item a symbolic link?
--   `isReadable` **[boolean][136]** Can the current user read the item?
--   `isWritable` **[boolean][136]** Can the current user write the item?
--   `isDeletable` **[boolean][136]** Can the current user delete the item?
--   `isExecutable` **[boolean][136]** Can the current user delete the item?
--   `isHidden` **[boolean][136]** Is the item hidden from display?
--   `isQuarantined` **[boolean][136]** Is the item quarantined by macOS?
--   `dateCreated` **[Date][155]** Creation date (ctime) of the item.
--   `dateModified` **[Date][155]** Last modification date (mtime) of the item.
--   `displayName` **[string][130]** Localised name of the item.
--   `displayParts` **[Array][131]&lt;[string][130]>** User visible parts of the path to the item.
--   `typeUTI` **[string][130]** Item type key (UTI).
--   `typeName` **[string][130]** Item type localised name.
--   `quarantineData` **[object][132]** macOS quarantine properties of the item.
+-   `owner` **[FSOwnerObject][155]** The user owning the item.
+-   `group` **[FSOwnerObject][155]** The group owning the item.
+-   `permissions` **[number][139]** The POSIX permissions mask of the item.
+-   `fileSize` **[number][139]** The size of the item, in bytes (does not include folder contents).
+-   `extendedAttributes` **[object][133]** Extended file system attributes of the item.
+-   `isDirectory` **[boolean][137]** Is the item a directory?
+-   `isPackage` **[boolean][137]** Is the item a macOS package?
+-   `isFile` **[boolean][137]** Is the item a regular file?
+-   `isAlias` **[boolean][137]** Is the item a Finder alias?
+-   `isSymlink` **[boolean][137]** Is the item a symbolic link?
+-   `isReadable` **[boolean][137]** Can the current user read the item?
+-   `isWritable` **[boolean][137]** Can the current user write the item?
+-   `isDeletable` **[boolean][137]** Can the current user delete the item?
+-   `isExecutable` **[boolean][137]** Can the current user delete the item?
+-   `isHidden` **[boolean][137]** Is the item hidden from display?
+-   `isQuarantined` **[boolean][137]** Is the item quarantined by macOS?
+-   `dateCreated` **[Date][156]** Creation date (ctime) of the item.
+-   `dateModified` **[Date][156]** Last modification date (mtime) of the item.
+-   `displayName` **[string][131]** Localised name of the item.
+-   `displayParts` **[Array][132]&lt;[string][131]>** User visible parts of the path to the item.
+-   `typeUTI` **[string][131]** Item type key (UTI).
+-   `typeName` **[string][131]** Item type localised name.
+-   `quarantineData` **[object][133]** macOS quarantine properties of the item.
 
 ## FinderTags
 
-[Libraries/FinderTags.jxa:10-10][156]
+[Libraries/FinderTags.jxa:10-10][157]
 
 macOS native Finder tagging functionality.
 
@@ -496,99 +497,99 @@ macOS native Finder tagging functionality.
 
 ### getTags
 
-[Libraries/FinderTags.jxa:26-37][157]
+[Libraries/FinderTags.jxa:26-37][158]
 
 Get the Finder tags of a file system item.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** The path to the file system item.
--   `options` **[object][132]?** Reading operation options.
-    -   `options.quiet` **[boolean][136]** Return an empty Array if an error occurs. (optional, default `false`)
+-   `path` **([string][131] | Path)** The path to the file system item.
+-   `options` **[object][133]?** Reading operation options.
+    -   `options.quiet` **[boolean][137]** Return an empty Array if an error occurs. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs reading the tags, unless `options.quiet` is truthy.
+-   Throws **[Error][134]** When an error occurs reading the tags, unless `options.quiet` is truthy.
 
-Returns **[string][130]** The tags of the object.
+Returns **[string][131]** The tags of the object.
 
 ### setTags
 
-[Libraries/FinderTags.jxa:51-63][158]
+[Libraries/FinderTags.jxa:51-63][159]
 
 Set the Finder tags of a file system item, overwriting existing tags.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** The path to the file system item.
--   `tags` **([string][130] \| [Array][131]&lt;[string][130]>)** The tags to set.
--   `options` **[object][132]?** Tagging operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` if an error occurs. (optional, default `false`)
+-   `path` **([string][131] | Path)** The path to the file system item.
+-   `tags` **([string][131] \| [Array][132]&lt;[string][131]>)** The tags to set.
+-   `options` **[object][133]?** Tagging operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` if an error occurs. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs setting the tags, unless `options.quiet` is truthy.
+-   Throws **[Error][134]** When an error occurs setting the tags, unless `options.quiet` is truthy.
 
-Returns **[Array][131]&lt;[string][130]>** The tags set for `path`, or `undefined` if the operation failed
+Returns **[Array][132]&lt;[string][131]>** The tags set for `path`, or `undefined` if the operation failed
 and `options.quiet` is truthy.
 
 ### addTags
 
-[Libraries/FinderTags.jxa:77-84][159]
+[Libraries/FinderTags.jxa:77-84][160]
 
 Add Finder tags to a file system item.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** The path to the file system item.
--   `tags` **([string][130] \| [Array][131]&lt;[string][130]>)** The tags to add.
--   `options` **[object][132]?** Tagging operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` if an error occurs. (optional, default `false`)
+-   `path` **([string][131] | Path)** The path to the file system item.
+-   `tags` **([string][131] \| [Array][132]&lt;[string][131]>)** The tags to add.
+-   `options` **[object][133]?** Tagging operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` if an error occurs. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs adding the tags, unless `options.quiet` is truthy.
+-   Throws **[Error][134]** When an error occurs adding the tags, unless `options.quiet` is truthy.
 
-Returns **[Array][131]&lt;[string][130]>** The tags set for `path`, or `undefined` if the operation failed
+Returns **[Array][132]&lt;[string][131]>** The tags set for `path`, or `undefined` if the operation failed
 and `options.quiet` is truthy.
 
 ### removeTags
 
-[Libraries/FinderTags.jxa:98-102][160]
+[Libraries/FinderTags.jxa:98-102][161]
 
 Remove specific Finder tags from a file system item.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** The path to the file system item.
--   `tags` **([string][130] \| [Array][131]&lt;[string][130]>)** The tags to remove.
--   `options` **[object][132]?** Tagging operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` if an error occurs. (optional, default `false`)
+-   `path` **([string][131] | Path)** The path to the file system item.
+-   `tags` **([string][131] \| [Array][132]&lt;[string][131]>)** The tags to remove.
+-   `options` **[object][133]?** Tagging operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` if an error occurs. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs removing the tags, unless `options.quiet` is truthy.
+-   Throws **[Error][134]** When an error occurs removing the tags, unless `options.quiet` is truthy.
 
-Returns **[Array][131]&lt;[string][130]>** The tags set for `path`, or `undefined` if the operation failed
+Returns **[Array][132]&lt;[string][131]>** The tags set for `path`, or `undefined` if the operation failed
 and `options.quiet` is truthy.
 
 ### clearTags
 
-[Libraries/FinderTags.jxa:115-117][161]
+[Libraries/FinderTags.jxa:115-117][162]
 
 Remove all Finder tags from a file system item.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** The path to the file system item.
--   `options` **[object][132]?** Tagging operation options.
-    -   `options.quiet` **[boolean][136]** Return `false` if an error occurs. (optional, default `false`)
+-   `path` **([string][131] | Path)** The path to the file system item.
+-   `options` **[object][133]?** Tagging operation options.
+    -   `options.quiet` **[boolean][137]** Return `false` if an error occurs. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs removing the tags, unless `options.quiet` is truthy.
+-   Throws **[Error][134]** When an error occurs removing the tags, unless `options.quiet` is truthy.
 
-Returns **[Array][131]&lt;[string][130]>** The tags set for `path`, or `undefined` if the operation failed
+Returns **[Array][132]&lt;[string][131]>** The tags set for `path`, or `undefined` if the operation failed
 and `options.quiet` is truthy.
 
 ## JXA
 
-[Libraries/JXA.jxa:22-22][162]
+[Libraries/JXA.jxa:22-22][163]
 
 **JXA Runtime injection functionality.**
 
@@ -616,30 +617,30 @@ var _p = new Function(jxa.source('Path')); _p(); _p = null
 
 ### paths
 
-[Libraries/JXA.jxa:41-74][163]
+[Libraries/JXA.jxa:41-74][164]
 
 Get all existing paths where a JXA library module might be located.
 
-Returns **[Array][131]&lt;Path>** The existing search paths for modules.
+Returns **[Array][132]&lt;Path>** The existing search paths for modules.
 
 ### locate
 
-[Libraries/JXA.jxa:84-99][164]
+[Libraries/JXA.jxa:84-99][165]
 
 Locate a JXA library module by name.
 
 #### Parameters
 
--   `name` **[string][130]** The name of the module to locate.
--   `all` **[string][130]?** Whether to return all located library instances.
+-   `name` **[string][131]** The name of the module to locate.
+-   `all` **[string][131]?** Whether to return all located library instances.
 
-Returns **(Path | [Array][131]&lt;Path>)** first found location, or all locations if `all` is truthy.
+Returns **(Path | [Array][132]&lt;Path>)** first found location, or all locations if `all` is truthy.
 
 ### source
 
-[Libraries/JXA.jxa:122-134][165]
+[Libraries/JXA.jxa:122-134][166]
 
--   **See**: for kudos [https://github.com/dtinth/JXA-Cookbook/wiki/Importing-Scripts][166]
+-   **See**: for kudos [https://github.com/dtinth/JXA-Cookbook/wiki/Importing-Scripts][167]
 
 Get the literal contents of a JXA library module identified by name.
 Notes:
@@ -656,13 +657,13 @@ Notes:
 
 #### Parameters
 
--   `name` **[string][130]** The name of the module to locate.
+-   `name` **[string][131]** The name of the module to locate.
 
 
--   Throws **[Error][133]** When unable to read the file contents.
--   Throws **[RangeError][167]** When unable to locate the module.
+-   Throws **[Error][134]** When unable to read the file contents.
+-   Throws **[RangeError][168]** When unable to locate the module.
 
-Returns **[string][130]** Code literal.
+Returns **[string][131]** Code literal.
 
 **Meta**
 
@@ -670,7 +671,7 @@ Returns **[string][130]** Code literal.
 
 ## Network
 
-[Libraries/Network.jxa:10-10][168]
+[Libraries/Network.jxa:10-10][169]
 
 macOS native network functionality.
 
@@ -682,15 +683,15 @@ macOS native network functionality.
 
 ### hasInternetConnection
 
-[Libraries/Network.jxa:24-30][169]
+[Libraries/Network.jxa:24-30][170]
 
 Check if there is internet connectivity.
 
-Returns **[boolean][136]** Is there internet connectivity?
+Returns **[boolean][137]** Is there internet connectivity?
 
 ## PDFFile
 
-[Libraries/PDFFile.jxa:10-10][170]
+[Libraries/PDFFile.jxa:10-10][171]
 
 macOS native PDF functionality.
 
@@ -702,79 +703,79 @@ macOS native PDF functionality.
 
 ### isReadable
 
-[Libraries/PDFFile.jxa:44-46][171]
+[Libraries/PDFFile.jxa:44-46][172]
 
 Check if a PDF file’s contents are readable.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the PDF document.
--   `password` **[string][130]** Password to use to unlock the document.
+-   `path` **([string][131] | Path)** Path to the PDF document.
+-   `password` **[string][131]** Password to use to unlock the document.
 
-Returns **[boolean][136]** Are the contents readable?
+Returns **[boolean][137]** Are the contents readable?
 
 ### getText
 
-[Libraries/PDFFile.jxa:59-68][172]
+[Libraries/PDFFile.jxa:59-68][173]
 
 Get a PDF file’s text.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the PDF document.
--   `options` **[object][132]?** Options for the reading operation.
-    -   `options.password` **[string][130]?** Password to use to unlock the document.
-    -   `options.objects` **[boolean][136]** Include object embed placeholders? (optional, default `false`)
-    -   `options.compact` **[boolean][136]** Strip empty pages? (optional, default `false`)
+-   `path` **([string][131] | Path)** Path to the PDF document.
+-   `options` **[object][133]?** Options for the reading operation.
+    -   `options.password` **[string][131]?** Password to use to unlock the document.
+    -   `options.objects` **[boolean][137]** Include object embed placeholders? (optional, default `false`)
+    -   `options.compact` **[boolean][137]** Strip empty pages? (optional, default `false`)
 
-Returns **[string][130]** The file text, or `undefined` if the PDF could not be unlocked.
+Returns **[string][131]** The file text, or `undefined` if the PDF could not be unlocked.
 
 ### getProperties
 
-[Libraries/PDFFile.jxa:85-95][173]
+[Libraries/PDFFile.jxa:85-95][174]
 
 Get a PDF file’s properties.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the PDF document.
+-   `path` **([string][131] | Path)** Path to the PDF document.
 
-Returns **[PDFProperties][174]** The PDF file properties.
+Returns **[PDFProperties][175]** The PDF file properties.
 
 ### pageCount
 
-[Libraries/PDFFile.jxa:108-127][175]
+[Libraries/PDFFile.jxa:108-127][176]
 
 Get a PDF file’s page count.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the PDF document.
--   `options` **[object][132]?** Options for the reading operation.
-    -   `options.password` **[string][130]?** Password to use to unlock the document.
-    -   `options.text` **[boolean][136]** Include text pages? (optional, default `true`)
-    -   `options.objects` **[boolean][136]** Include object embed pages? (optional, default `true`)
+-   `path` **([string][131] | Path)** Path to the PDF document.
+-   `options` **[object][133]?** Options for the reading operation.
+    -   `options.password` **[string][131]?** Password to use to unlock the document.
+    -   `options.text` **[boolean][137]** Include text pages? (optional, default `true`)
+    -   `options.objects` **[boolean][137]** Include object embed pages? (optional, default `true`)
 
-Returns **[number][138]** The page count, or `undefined` if the PDF could not be unlocked.
+Returns **[number][139]** The page count, or `undefined` if the PDF could not be unlocked.
 
 ## PDFProperties
 
-[Libraries/PDFFile.jxa:85-95][176]
+[Libraries/PDFFile.jxa:85-95][177]
 
 The properties of a PDF file.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `encrypted` **[boolean][136]** Is the PDF encrypted?
--   `copyable` **[boolean][136]** Is the PDF copyable?
--   `version` **[string][130]** The PDF version.
--   `attributes` **[object][132]** The PDF document attributes.
+-   `encrypted` **[boolean][137]** Is the PDF encrypted?
+-   `copyable` **[boolean][137]** Is the PDF copyable?
+-   `version` **[string][131]** The PDF version.
+-   `attributes` **[object][133]** The PDF document attributes.
 
 ## Process
 
-[Libraries/Process.jxa:14-14][177]
+[Libraries/Process.jxa:14-14][178]
 
 macOS native process information functionality.
 
@@ -786,20 +787,20 @@ macOS native process information functionality.
 
 ### info
 
-[Libraries/Process.jxa:37-43][178]
+[Libraries/Process.jxa:37-43][179]
 
 Get information about the current process.
 
-Returns **[ProcInfo][179]** The process information.
+Returns **[ProcInfo][180]** The process information.
 
 ### args
 
-[Libraries/Process.jxa:53-58][180]
+[Libraries/Process.jxa:53-58][181]
 
 Return the arguments passed to the current process.
 Note argv[0] is the first passed argument, NOT the path to the process.
 
-Returns **[Array][131]&lt;[string][130]>** The arguments.
+Returns **[Array][132]&lt;[string][131]>** The arguments.
 
 **Meta**
 
@@ -807,11 +808,11 @@ Returns **[Array][131]&lt;[string][130]>** The arguments.
 
 ### env
 
-[Libraries/Process.jxa:67-69][181]
+[Libraries/Process.jxa:67-69][182]
 
 Return environment variables for the current application.
 
-Returns **[object][132]** Keyed on the environment variable names.
+Returns **[object][133]** Keyed on the environment variable names.
 
 **Meta**
 
@@ -819,77 +820,77 @@ Returns **[object][132]** Keyed on the environment variable names.
 
 ## ProcInfo
 
-[Libraries/Process.jxa:37-43][182]
+[Libraries/Process.jxa:37-43][183]
 
 Process information.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `name` **[string][130]** The process name.
+-   `name` **[string][131]** The process name.
 -   `path` **Path** The process' location in the file system.
--   `id` **[number][138]** The process identifier.
+-   `id` **[number][139]** The process identifier.
 
 ## Spotlight
 
-[Libraries/Spotlight.jxa:10-10][183]
+[Libraries/Spotlight.jxa:10-10][184]
 
 macOS native file search functionality.
 
 **Meta**
 
--   **version**: 1.5.0
+-   **version**: 1.5.1
 -   **author**: Martin Kopischke &lt;martin@kopischke.net>
 -   **license**: MIT
 
 ### find
 
-[Libraries/Spotlight.jxa:107-183][184]
+[Libraries/Spotlight.jxa:107-183][185]
 
 Run a Spotlight query in (a) designated location(s).
 Unlike with the MDQuery API, sorting on 'kMDItemPath' actually works.
 
 #### Parameters
 
--   `query` **[string][130]** The Spotlight query to use.
--   `locations` **([string][130] \| [Array][131]&lt;[string][130]>)** The kMDQueryScope(s) to search. (optional, default `'kMDQueryScopeAllIndexed'`)
--   `matchValues` **([string][130] \| [Array][131]&lt;[string][130]>)** The kmDItem\* value(s) to retrieve. (optional, default `'kMDItemPath'`)
--   `sortedBy` **[string][130]?** The kmDItem\* metadata value(s) to sort results by.
--   `maxResults` **[number][138]?** The maximum number of matches to return (all if unspecified).
+-   `query` **[string][131]** The Spotlight query to use.
+-   `locations` **([string][131] \| [Array][132]&lt;[string][131]>)** The kMDQueryScope(s) to search. (optional, default `'kMDQueryScopeAllIndexed'`)
+-   `matchValues` **([string][131] \| [Array][132]&lt;[string][131]>)** The kmDItem\* value(s) to retrieve. (optional, default `'kMDItemPath'`)
+-   `sortedBy` **[string][131]?** The kmDItem\* metadata value(s) to sort results by.
+-   `maxResults` **[number][139]?** The maximum number of matches to return (all if unspecified).
 
 
--   Throws **[Error][133]** When en error occurs executing the query.
+-   Throws **[Error][134]** When en error occurs executing the query.
 
-Returns **[Array][131]&lt;[object][132]>** The matches for the query, keyed on `matchValues`.
+Returns **[Array][132]&lt;[object][133]>** The matches for the query, keyed on `matchValues`.
 
 ### metadata
 
-[Libraries/Spotlight.jxa:192-200][185]
+[Libraries/Spotlight.jxa:192-200][186]
 
 Get the Spotlight metadata for a file system item.
 
 #### Parameters
 
--   `forPath` **([string][130] | Path)** Path to the file system object.
+-   `path` **([string][131] | Path)** Path to the file system object.
 
-Returns **[object][132]** The Spotlight metadata for the item.
+Returns **[object][133]** The Spotlight metadata for the item.
 
 ## System
 
-[Libraries/System.jxa:10-10][186]
+[Libraries/System.jxa:10-10][187]
 
 macOS native system functionality.
 
 **Meta**
 
--   **version**: 1.4.0
+-   **version**: 1.4.2
 -   **author**: Martin Kopischke &lt;martin@kopischke.net>
 -   **license**: MIT
 
 ### pathTo
 
-[Libraries/System.jxa:32-36][187]
+[Libraries/System.jxa:32-36][188]
 
 Get the path(s) for a system folder in the designated domain(s).
 For more convenience retrieving some often queried user directories,
@@ -897,14 +898,14 @@ see the `pathToUser*` functions below.
 
 #### Parameters
 
--   `folder` **[number][138]** The `NSSearchPathDirectory` to look up.
--   `domains` **[number][138]** An OR’ed bit mask of `NSSearchPathDomainMask` domains.
+-   `folder` **[number][139]** The `NSSearchPathDirectory` to look up.
+-   `domains` **[number][139]** An OR’ed bit mask of `NSSearchPathDomainMask` domains.
 
-Returns **[Array][131]&lt;Path>** The matching path(s).
+Returns **[Array][132]&lt;Path>** The matching path(s).
 
 ### pathToUserHome
 
-[Libraries/System.jxa:44-46][188]
+[Libraries/System.jxa:44-46][189]
 
 Get the path to the current user’s Home directory.
 
@@ -912,7 +913,7 @@ Returns **Path** The matching path.
 
 ### pathToUserDocuments
 
-[Libraries/System.jxa:54-56][189]
+[Libraries/System.jxa:54-56][190]
 
 Get the path to the current user’s Documents directory.
 
@@ -920,7 +921,7 @@ Returns **Path** The matching path.
 
 ### pathToUserDesktop
 
-[Libraries/System.jxa:64-66][190]
+[Libraries/System.jxa:64-66][191]
 
 Get the path to the current user’s Desktop directory.
 
@@ -928,7 +929,7 @@ Returns **Path** The matching path.
 
 ### pathToUserDownloads
 
-[Libraries/System.jxa:74-76][191]
+[Libraries/System.jxa:74-76][192]
 
 Get the path to the current user’s Downloads directory.
 
@@ -936,7 +937,7 @@ Returns **Path** The matching path.
 
 ### pathToUserLibrary
 
-[Libraries/System.jxa:84-86][192]
+[Libraries/System.jxa:84-86][193]
 
 Get the path to the current user’s Library directory.
 
@@ -944,7 +945,7 @@ Returns **Path** The matching path.
 
 ### pathToTempDirectory
 
-[Libraries/System.jxa:94-96][193]
+[Libraries/System.jxa:94-96][194]
 
 Get the path to the current user’s Temp directory.
 
@@ -952,56 +953,68 @@ Returns **Path** The matching path.
 
 ### versionString
 
-[Libraries/System.jxa:104-106][194]
+[Libraries/System.jxa:104-106][195]
 
 Get the OS version info in string form.
 
-Returns **[string][130]** The OS version string.
+Returns **[string][131]** The OS version string.
 
 ### versionInfo
 
-[Libraries/System.jxa:114-118][195]
+[Libraries/System.jxa:114-118][196]
 
 Get the OS version info in Object form.
 
-Returns **[object][132]** The OS version.
+Returns **[object][133]** The OS version.
 
 ### versionAtLeast
 
-[Libraries/System.jxa:129-136][196]
+[Libraries/System.jxa:129-136][197]
 
 Check if the OS version is at least as specified.
 
 #### Parameters
 
--   `major` **[number][138]** The major OS version number to check. (optional, default `0`)
--   `minor` **[number][138]** The minor OS version number to check. (optional, default `0`)
--   `patch` **[number][138]** The patch OS version number to check. (optional, default `0`)
+-   `major` **[number][139]** The major OS version number to check. (optional, default `0`)
+-   `minor` **[number][139]** The minor OS version number to check. (optional, default `0`)
+-   `patch` **[number][139]** The patch OS version number to check. (optional, default `0`)
 
-Returns **[boolean][136]** Is the OS version at least as specified?
+Returns **[boolean][137]** Is the OS version at least as specified?
 
 ### versionCompare
 
-[Libraries/System.jxa:152-165][197]
+[Libraries/System.jxa:157-170][198]
 
 Compare OS version info.
 Follows sort() semantics (i.e. returns &lt; 0 if the compared version is
 smaller than the OS one, 0 if identical, > 0 if it is greater than the OS one).
-Missing or `null`ed arguments will be ignored for comparison purposes,
-starting with the first one so defined (i.e. `versionCompare(10, null, 5)`
-only compares the major version).
+Missing or `null`ed arguments will be ignored for comparison purposes.
 
 #### Parameters
 
--   `major` **[number][138]?** The major OS version number to compare.
--   `minor` **[number][138]?** The minor OS version number to compare.
--   `patch` **[number][138]?** The patch OS version number to compare.
+-   `major` **[number][139]?** The major OS version number to compare.
+-   `minor` **[number][139]?** The minor OS version number to compare.
+-   `patch` **[number][139]?** The patch OS version number to compare.
 
-Returns **[number][138]** The comparison result according to `sort()` semantics.
+#### Examples
+
+Comparison results
+
+
+```javascript
+const sys = Library('System')
+// on macOS 10.12.5
+sys.versionCompare(10, 12, 5)   // => 0
+sys.versionCompare(10, 13)      // => 1
+sys.versionCompare(10, null, 5) // => 0
+sys.versionCompare()            // => undefined
+```
+
+Returns **[number][139]** The comparison result according to `sort()` semantics.
 
 ## TextFile
 
-[Libraries/TextFile.jxa:10-10][198]
+[Libraries/TextFile.jxa:10-10][199]
 
 macOS native plain text file handling.
 
@@ -1013,58 +1026,58 @@ macOS native plain text file handling.
 
 ### read
 
-[Libraries/TextFile.jxa:25-33][199]
+[Libraries/TextFile.jxa:25-33][200]
 
 Read a plain text file’s content, detecting its encoding if needed.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file to read.
--   `encoding` **[string][130]?** Use this NSStringEncoding when reading the file.
+-   `path` **([string][131] | Path)** Path to the file to read.
+-   `encoding` **[string][131]?** Use this NSStringEncoding when reading the file.
 
 
--   Throws **[Error][133]** When an error occurs reading the file.
+-   Throws **[Error][134]** When an error occurs reading the file.
 
-Returns **[string][130]** The contents of the file.
+Returns **[string][131]** The contents of the file.
 
 ### write
 
-[Libraries/TextFile.jxa:48-58][200]
+[Libraries/TextFile.jxa:48-58][201]
 
 Write a String to a plain text file. Existing files are overwritten.
 
 #### Parameters
 
--   `text` **[string][130]** Text contents to write to file.
--   `path` **([string][130] | Path)** Path to the file to write.
--   `options` **[object][132]?** Write options.
-    -   `options.atomic` **[boolean][136]** Write the file atomically. (optional, default `true`)
-    -   `options.encoding` **[number][138]** NS\*Encoding to use for writing. (optional, default `NSUTF8StringEncoding`)
-    -   `options.quiet` **[boolean][136]** Return `false` on error. (optional, default `false`)
+-   `text` **[string][131]** Text contents to write to file.
+-   `path` **([string][131] | Path)** Path to the file to write.
+-   `options` **[object][133]?** Write options.
+    -   `options.atomic` **[boolean][137]** Write the file atomically. (optional, default `true`)
+    -   `options.encoding` **[number][139]** NS\*Encoding to use for writing. (optional, default `NSUTF8StringEncoding`)
+    -   `options.quiet` **[boolean][137]** Return `false` on error. (optional, default `false`)
 
 
--   Throws **[Error][133]** When an error occurs writing the file, unless options.quiet\` is truthy.
+-   Throws **[Error][134]** When an error occurs writing the file, unless options.quiet\` is truthy.
 
-Returns **[boolean][136]** Success of the write; note `false` is only returned on `options.quiet`.
+Returns **[boolean][137]** Success of the write; note `false` is only returned on `options.quiet`.
 
 ### encoding
 
-[Libraries/TextFile.jxa:68-76][201]
+[Libraries/TextFile.jxa:68-76][202]
 
 Detect the encoding of a plain text file.
 
 #### Parameters
 
--   `path` **([string][130] | Path)** Path to the file to read.
+-   `path` **([string][131] | Path)** Path to the file to read.
 
 
--   Throws **[Error][133]** When an error occurs reading the file.
+-   Throws **[Error][134]** When an error occurs reading the file.
 
-Returns **[number][138]** The corresponding NSStringEncoding value.
+Returns **[number][139]** The corresponding NSStringEncoding value.
 
 ## TextParser
 
-[Libraries/TextParser.jxa:10-10][202]
+[Libraries/TextParser.jxa:10-10][203]
 
 macOS native text parsing functionality.
 
@@ -1076,197 +1089,197 @@ macOS native text parsing functionality.
 
 ### constants
 
-[Libraries/TextParser.jxa:89-91][203]
+[Libraries/TextParser.jxa:89-91][204]
 
 Get the relevant NSLinguistic\* constants across to JXA.
 Needed as `Library()` only exposes functions.
 
-Returns **[TextParserConstants][204]** The full set of TextParser constants.
+Returns **[TextParserConstants][205]** The full set of TextParser constants.
 
 ### language
 
-[Libraries/TextParser.jxa:132-138][205]
+[Libraries/TextParser.jxa:132-138][206]
 
 Detect the dominant language of a string.
 
 #### Parameters
 
--   `string` **[string][130]** The string to analyse.
+-   `string` **[string][131]** The string to analyse.
 
-Returns **[string][130]** A two-letter language code (or `undefined` if unsuccessful).
+Returns **[string][131]** A two-letter language code (or `undefined` if unsuccessful).
 
 ### tokenizers
 
-[Libraries/TextParser.jxa:147-152][206]
+[Libraries/TextParser.jxa:147-152][207]
 
 Get all available tokenisers for a designated language.
 
 #### Parameters
 
--   `language` **[string][130]?** Two-letter code. Defaults to the current locale's language.
+-   `language` **[string][131]?** Two-letter code. Defaults to the current locale's language.
 
-Returns **[Array][131]&lt;[string][130]>** The available NSLinguisticTagSchemes.
+Returns **[Array][132]&lt;[string][131]>** The available NSLinguisticTagSchemes.
 
 ### tokenize
 
-[Libraries/TextParser.jxa:170-183][207]
+[Libraries/TextParser.jxa:170-183][208]
 
 Tokenise a string with a designated scheme.
 
 #### Parameters
 
--   `string` **[string][130]** The string to tokenise.
--   `scheme` **[string][130]** The NSLinguisticTagScheme to use for the analysis.
+-   `string` **[string][131]** The string to tokenise.
+-   `scheme` **[string][131]** The NSLinguisticTagScheme to use for the analysis.
 
-Returns **[Array][131]&lt;[Token][208]>** The tokens.
+Returns **[Array][132]&lt;[Token][209]>** The tokens.
 
 ### extractAddresses
 
-[Libraries/TextParser.jxa:200-202][209]
+[Libraries/TextParser.jxa:200-202][210]
 
 Get all address tokens from a string.
 
 #### Parameters
 
--   `fromString` **[string][130]** The string to tokenise.
+-   `fromString` **[string][131]** The string to tokenise.
 
-Returns **[Array][131]&lt;[AddressMatch][210]>** All token matches.
+Returns **[Array][132]&lt;[AddressMatch][211]>** All token matches.
 
 ### extractDates
 
-[Libraries/TextParser.jxa:219-221][211]
+[Libraries/TextParser.jxa:219-221][212]
 
 Get all date tokens from a string.
 
 #### Parameters
 
--   `fromString` **[string][130]** The string to tokenise.
+-   `fromString` **[string][131]** The string to tokenise.
 
-Returns **[Array][131]&lt;[DateMatch][212]>** All token matches.
+Returns **[Array][132]&lt;[DateMatch][213]>** All token matches.
 
 ### extractPhoneNumbers
 
-[Libraries/TextParser.jxa:256-258][213]
+[Libraries/TextParser.jxa:256-258][214]
 
 Get all phone number tokens from a string.
 
 #### Parameters
 
--   `fromString` **[string][130]** The string to tokenise.
+-   `fromString` **[string][131]** The string to tokenise.
 
-Returns **[Array][131]&lt;[PhoneNumberMatch][214]>** All token matches.
+Returns **[Array][132]&lt;[PhoneNumberMatch][215]>** All token matches.
 
 ### extractTransitInfo
 
-[Libraries/TextParser.jxa:275-277][215]
+[Libraries/TextParser.jxa:275-277][216]
 
 Get all transit info tokens from a string.
 
 #### Parameters
 
--   `fromString` **[string][130]** The string to tokenise.
+-   `fromString` **[string][131]** The string to tokenise.
 
-Returns **[Array][131]&lt;[TransitInfoMatch][216]>** All token matches.
+Returns **[Array][132]&lt;[TransitInfoMatch][217]>** All token matches.
 
 ## TextParserConstants
 
-[Libraries/TextParser.jxa:26-79][217]
+[Libraries/TextParser.jxa:26-79][218]
 
 TextParser constants.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `schemes` **[object][132]&lt;[string][130], [string][130]>** NSLinguisticTagScheme constants.
--   `tokens` **[object][132]&lt;[string][130], [string][130]>** NSLinguisticTagSchemeTokenType constants.
--   `classes` **[object][132]&lt;[string][130], [string][130]>** NSLinguisticTagSchemeLexicalClass constants.
--   `names` **[object][132]&lt;[string][130], [string][130]>** NSLinguisticTagSchemeNameType constants.
--   `types` **[object][132]&lt;[string][130], [number][138]>** NSTextCheckingType constants.
+-   `schemes` **[object][133]&lt;[string][131], [string][131]>** NSLinguisticTagScheme constants.
+-   `tokens` **[object][133]&lt;[string][131], [string][131]>** NSLinguisticTagSchemeTokenType constants.
+-   `classes` **[object][133]&lt;[string][131], [string][131]>** NSLinguisticTagSchemeLexicalClass constants.
+-   `names` **[object][133]&lt;[string][131], [string][131]>** NSLinguisticTagSchemeNameType constants.
+-   `types` **[object][133]&lt;[string][131], [number][139]>** NSTextCheckingType constants.
 
 ## Token
 
-[Libraries/TextParser.jxa:170-183][218]
+[Libraries/TextParser.jxa:170-183][219]
 
 Token object returned when tokenising a string.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `kind` **[string][130]** The token kind.
--   `index` **[number][138]** The start index of the token in the source string.
--   `value` **[string][130]** The string matching the token.
+-   `kind` **[string][131]** The token kind.
+-   `index` **[number][139]** The start index of the token in the source string.
+-   `value` **[string][131]** The string matching the token.
 
 ## AddressMatch
 
-[Libraries/TextParser.jxa:200-202][219]
+[Libraries/TextParser.jxa:200-202][220]
 
 Address data found in a string.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `data` **[Array][131]&lt;[string][130]>** The detected address components.
--   `index` **[number][138]** The index of the match in the source string.
--   `raw` **[string][130]** The matched source string.
+-   `data` **[Array][132]&lt;[string][131]>** The detected address components.
+-   `index` **[number][139]** The index of the match in the source string.
+-   `raw` **[string][131]** The matched source string.
 
 ## DateMatch
 
-[Libraries/TextParser.jxa:219-221][220]
+[Libraries/TextParser.jxa:219-221][221]
 
 Date found in a string.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `data` **[Date][155]** The detected Date.
--   `index` **[number][138]** The index of the match in the source string.
--   `raw` **[string][130]** The matched source string.
+-   `data` **[Date][156]** The detected Date.
+-   `index` **[number][139]** The index of the match in the source string.
+-   `raw` **[string][131]** The matched source string.
 
 ## LinkMatch
 
-[Libraries/TextParser.jxa:237-239][221]
+[Libraries/TextParser.jxa:237-239][222]
 
 Link found in a string.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `data` **[string][130]** The detected Link.
--   `index` **[number][138]** The of the match.
--   `raw` **[string][130]** The raw match.
+-   `data` **[string][131]** The detected Link.
+-   `index` **[number][139]** The of the match.
+-   `raw` **[string][131]** The raw match.
 
 ## PhoneNumberMatch
 
-[Libraries/TextParser.jxa:256-258][222]
+[Libraries/TextParser.jxa:256-258][223]
 
 Phone number found in a string.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `data` **[string][130]** The detected phone number.
--   `index` **[number][138]** The index of the match in the source string.
--   `raw` **[string][130]** The matched source string.
+-   `data` **[string][131]** The detected phone number.
+-   `index` **[number][139]** The index of the match in the source string.
+-   `raw` **[string][131]** The matched source string.
 
 ## TransitInfoMatch
 
-[Libraries/TextParser.jxa:275-277][223]
+[Libraries/TextParser.jxa:275-277][224]
 
 Transit info data found in a string.
 
-Type: [object][132]
+Type: [object][133]
 
 ### Properties
 
--   `data` **[Array][131]&lt;[string][130]>** The detected transit info components.
--   `index` **[number][138]** The index of the match in the source string.
--   `raw` **[string][130]** The matched source string.
+-   `data` **[Array][132]&lt;[string][131]>** The detected transit info components.
+-   `index` **[number][139]** The index of the match in the source string.
+-   `raw` **[string][131]** The matched source string.
 
 [1]: #cli
 
@@ -1446,270 +1459,272 @@ Type: [object][132]
 
 [89]: #parameters-27
 
-[90]: #textfile
+[90]: #examples-1
 
-[91]: #read
+[91]: #textfile
 
-[92]: #parameters-28
+[92]: #read
 
-[93]: #write
+[93]: #parameters-28
 
-[94]: #parameters-29
+[94]: #write
 
-[95]: #encoding
+[95]: #parameters-29
 
-[96]: #parameters-30
+[96]: #encoding
 
-[97]: #textparser
+[97]: #parameters-30
 
-[98]: #constants
+[98]: #textparser
 
-[99]: #language
+[99]: #constants
 
-[100]: #parameters-31
+[100]: #language
 
-[101]: #tokenizers
+[101]: #parameters-31
 
-[102]: #parameters-32
+[102]: #tokenizers
 
-[103]: #tokenize
+[103]: #parameters-32
 
-[104]: #parameters-33
+[104]: #tokenize
 
-[105]: #extractaddresses
+[105]: #parameters-33
 
-[106]: #parameters-34
+[106]: #extractaddresses
 
-[107]: #extractdates
+[107]: #parameters-34
 
-[108]: #parameters-35
+[108]: #extractdates
 
-[109]: #extractphonenumbers
+[109]: #parameters-35
 
-[110]: #parameters-36
+[110]: #extractphonenumbers
 
-[111]: #extracttransitinfo
+[111]: #parameters-36
 
-[112]: #parameters-37
+[112]: #extracttransitinfo
 
-[113]: #textparserconstants
+[113]: #parameters-37
 
-[114]: #properties-5
+[114]: #textparserconstants
 
-[115]: #token
+[115]: #properties-5
 
-[116]: #properties-6
+[116]: #token
 
-[117]: #addressmatch
+[117]: #properties-6
 
-[118]: #properties-7
+[118]: #addressmatch
 
-[119]: #datematch
+[119]: #properties-7
 
-[120]: #properties-8
+[120]: #datematch
 
-[121]: #linkmatch
+[121]: #properties-8
 
-[122]: #properties-9
+[122]: #linkmatch
 
-[123]: #phonenumbermatch
+[123]: #properties-9
 
-[124]: #properties-10
+[124]: #phonenumbermatch
 
-[125]: #transitinfomatch
+[125]: #properties-10
 
-[126]: #properties-11
+[126]: #transitinfomatch
 
-[127]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/CLI.jxa#L13-L13 "Source code on GitHub"
+[127]: #properties-11
 
-[128]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/CLI.jxa#L66-L102 "Source code on GitHub"
+[128]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/CLI.jxa#L13-L13 "Source code on GitHub"
 
-[129]: https://stackoverflow.com/a/47315339
+[129]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/CLI.jxa#L66-L102 "Source code on GitHub"
 
-[130]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
+[130]: https://stackoverflow.com/a/47315339
 
-[131]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
+[131]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
 
-[132]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+[132]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
 
-[133]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
+[133]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
 
-[134]: #taskresult
+[134]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
 
-[135]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/CLI.jxa#L116-L126 "Source code on GitHub"
+[135]: #taskresult
 
-[136]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[136]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/CLI.jxa#L116-L126 "Source code on GitHub"
 
-[137]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/CLI.jxa#L40-L46 "Source code on GitHub"
+[137]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
 
-[138]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+[138]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/CLI.jxa#L40-L46 "Source code on GitHub"
 
-[139]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L13-L13 "Source code on GitHub"
+[139]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
 
-[140]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L53-L68 "Source code on GitHub"
+[140]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L13-L13 "Source code on GitHub"
 
-[141]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L85-L100 "Source code on GitHub"
+[141]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L53-L68 "Source code on GitHub"
 
-[142]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L118-L136 "Source code on GitHub"
+[142]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L85-L100 "Source code on GitHub"
 
-[143]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L150-L160 "Source code on GitHub"
+[143]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L118-L136 "Source code on GitHub"
 
-[144]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L174-L184 "Source code on GitHub"
+[144]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L150-L160 "Source code on GitHub"
 
-[145]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L203-L223 "Source code on GitHub"
+[145]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L174-L184 "Source code on GitHub"
 
-[146]: https://stackoverflow.com/a/17923494/990363
+[146]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L203-L223 "Source code on GitHub"
 
-[147]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L241-L256 "Source code on GitHub"
+[147]: https://stackoverflow.com/a/17923494/990363
 
-[148]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L270-L283 "Source code on GitHub"
+[148]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L241-L256 "Source code on GitHub"
 
-[149]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L298-L310 "Source code on GitHub"
+[149]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L270-L283 "Source code on GitHub"
 
-[150]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L363-L424 "Source code on GitHub"
+[150]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L298-L310 "Source code on GitHub"
 
-[151]: #fspropertiesobject
+[151]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L363-L424 "Source code on GitHub"
 
-[152]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L312-L318 "Source code on GitHub"
+[152]: #fspropertiesobject
 
-[153]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FileManager.jxa#L320-L347 "Source code on GitHub"
+[153]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L312-L318 "Source code on GitHub"
 
-[154]: #fsownerobject
+[154]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FileManager.jxa#L320-L347 "Source code on GitHub"
 
-[155]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date
+[155]: #fsownerobject
 
-[156]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FinderTags.jxa#L10-L10 "Source code on GitHub"
+[156]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date
 
-[157]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FinderTags.jxa#L26-L37 "Source code on GitHub"
+[157]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FinderTags.jxa#L10-L10 "Source code on GitHub"
 
-[158]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FinderTags.jxa#L51-L63 "Source code on GitHub"
+[158]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FinderTags.jxa#L26-L37 "Source code on GitHub"
 
-[159]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FinderTags.jxa#L77-L84 "Source code on GitHub"
+[159]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FinderTags.jxa#L51-L63 "Source code on GitHub"
 
-[160]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FinderTags.jxa#L98-L102 "Source code on GitHub"
+[160]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FinderTags.jxa#L77-L84 "Source code on GitHub"
 
-[161]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/FinderTags.jxa#L115-L117 "Source code on GitHub"
+[161]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FinderTags.jxa#L98-L102 "Source code on GitHub"
 
-[162]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/JXA.jxa#L22-L22 "Source code on GitHub"
+[162]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/FinderTags.jxa#L115-L117 "Source code on GitHub"
 
-[163]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/JXA.jxa#L41-L74 "Source code on GitHub"
+[163]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/JXA.jxa#L22-L22 "Source code on GitHub"
 
-[164]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/JXA.jxa#L84-L99 "Source code on GitHub"
+[164]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/JXA.jxa#L41-L74 "Source code on GitHub"
 
-[165]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/JXA.jxa#L122-L134 "Source code on GitHub"
+[165]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/JXA.jxa#L84-L99 "Source code on GitHub"
 
-[166]: https://github.com/dtinth/JXA-Cookbook/wiki/Importing-Scripts
+[166]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/JXA.jxa#L122-L134 "Source code on GitHub"
 
-[167]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/RangeError
+[167]: https://github.com/dtinth/JXA-Cookbook/wiki/Importing-Scripts
 
-[168]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Network.jxa#L10-L10 "Source code on GitHub"
+[168]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/RangeError
 
-[169]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Network.jxa#L24-L30 "Source code on GitHub"
+[169]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Network.jxa#L10-L10 "Source code on GitHub"
 
-[170]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/PDFFile.jxa#L10-L10 "Source code on GitHub"
+[170]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Network.jxa#L24-L30 "Source code on GitHub"
 
-[171]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/PDFFile.jxa#L44-L46 "Source code on GitHub"
+[171]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/PDFFile.jxa#L10-L10 "Source code on GitHub"
 
-[172]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/PDFFile.jxa#L59-L68 "Source code on GitHub"
+[172]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/PDFFile.jxa#L44-L46 "Source code on GitHub"
 
-[173]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/PDFFile.jxa#L85-L95 "Source code on GitHub"
+[173]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/PDFFile.jxa#L59-L68 "Source code on GitHub"
 
-[174]: #pdfproperties
+[174]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/PDFFile.jxa#L85-L95 "Source code on GitHub"
 
-[175]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/PDFFile.jxa#L108-L127 "Source code on GitHub"
+[175]: #pdfproperties
 
-[176]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/PDFFile.jxa#L69-L76 "Source code on GitHub"
+[176]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/PDFFile.jxa#L108-L127 "Source code on GitHub"
 
-[177]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Process.jxa#L14-L14 "Source code on GitHub"
+[177]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/PDFFile.jxa#L69-L76 "Source code on GitHub"
 
-[178]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Process.jxa#L37-L43 "Source code on GitHub"
+[178]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Process.jxa#L14-L14 "Source code on GitHub"
 
-[179]: #procinfo
+[179]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Process.jxa#L37-L43 "Source code on GitHub"
 
-[180]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Process.jxa#L53-L58 "Source code on GitHub"
+[180]: #procinfo
 
-[181]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Process.jxa#L67-L69 "Source code on GitHub"
+[181]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Process.jxa#L53-L58 "Source code on GitHub"
 
-[182]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Process.jxa#L23-L29 "Source code on GitHub"
+[182]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Process.jxa#L67-L69 "Source code on GitHub"
 
-[183]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Spotlight.jxa#L10-L10 "Source code on GitHub"
+[183]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Process.jxa#L23-L29 "Source code on GitHub"
 
-[184]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Spotlight.jxa#L107-L183 "Source code on GitHub"
+[184]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Spotlight.jxa#L10-L10 "Source code on GitHub"
 
-[185]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/Spotlight.jxa#L192-L200 "Source code on GitHub"
+[185]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Spotlight.jxa#L107-L183 "Source code on GitHub"
 
-[186]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L10-L10 "Source code on GitHub"
+[186]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/Spotlight.jxa#L192-L200 "Source code on GitHub"
 
-[187]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L32-L36 "Source code on GitHub"
+[187]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L10-L10 "Source code on GitHub"
 
-[188]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L44-L46 "Source code on GitHub"
+[188]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L32-L36 "Source code on GitHub"
 
-[189]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L54-L56 "Source code on GitHub"
+[189]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L44-L46 "Source code on GitHub"
 
-[190]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L64-L66 "Source code on GitHub"
+[190]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L54-L56 "Source code on GitHub"
 
-[191]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L74-L76 "Source code on GitHub"
+[191]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L64-L66 "Source code on GitHub"
 
-[192]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L84-L86 "Source code on GitHub"
+[192]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L74-L76 "Source code on GitHub"
 
-[193]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L94-L96 "Source code on GitHub"
+[193]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L84-L86 "Source code on GitHub"
 
-[194]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L104-L106 "Source code on GitHub"
+[194]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L94-L96 "Source code on GitHub"
 
-[195]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L114-L118 "Source code on GitHub"
+[195]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L104-L106 "Source code on GitHub"
 
-[196]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L129-L136 "Source code on GitHub"
+[196]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L114-L118 "Source code on GitHub"
 
-[197]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/System.jxa#L152-L165 "Source code on GitHub"
+[197]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L129-L136 "Source code on GitHub"
 
-[198]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextFile.jxa#L10-L10 "Source code on GitHub"
+[198]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/System.jxa#L157-L170 "Source code on GitHub"
 
-[199]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextFile.jxa#L25-L33 "Source code on GitHub"
+[199]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextFile.jxa#L10-L10 "Source code on GitHub"
 
-[200]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextFile.jxa#L48-L58 "Source code on GitHub"
+[200]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextFile.jxa#L25-L33 "Source code on GitHub"
 
-[201]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextFile.jxa#L68-L76 "Source code on GitHub"
+[201]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextFile.jxa#L48-L58 "Source code on GitHub"
 
-[202]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L10-L10 "Source code on GitHub"
+[202]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextFile.jxa#L68-L76 "Source code on GitHub"
 
-[203]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L89-L91 "Source code on GitHub"
+[203]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L10-L10 "Source code on GitHub"
 
-[204]: #textparserconstants
+[204]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L89-L91 "Source code on GitHub"
 
-[205]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L132-L138 "Source code on GitHub"
+[205]: #textparserconstants
 
-[206]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L147-L152 "Source code on GitHub"
+[206]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L132-L138 "Source code on GitHub"
 
-[207]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L170-L183 "Source code on GitHub"
+[207]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L147-L152 "Source code on GitHub"
 
-[208]: #token
+[208]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L170-L183 "Source code on GitHub"
 
-[209]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L200-L202 "Source code on GitHub"
+[209]: #token
 
-[210]: #addressmatch
+[210]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L200-L202 "Source code on GitHub"
 
-[211]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L219-L221 "Source code on GitHub"
+[211]: #addressmatch
 
-[212]: #datematch
+[212]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L219-L221 "Source code on GitHub"
 
-[213]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L256-L258 "Source code on GitHub"
+[213]: #datematch
 
-[214]: #phonenumbermatch
+[214]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L256-L258 "Source code on GitHub"
 
-[215]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L275-L277 "Source code on GitHub"
+[215]: #phonenumbermatch
 
-[216]: #transitinfomatch
+[216]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L275-L277 "Source code on GitHub"
 
-[217]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L16-L25 "Source code on GitHub"
+[217]: #transitinfomatch
 
-[218]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L154-L160 "Source code on GitHub"
+[218]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L16-L25 "Source code on GitHub"
 
-[219]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L185-L191 "Source code on GitHub"
+[219]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L154-L160 "Source code on GitHub"
 
-[220]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L204-L210 "Source code on GitHub"
+[220]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L185-L191 "Source code on GitHub"
 
-[221]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L223-L229 "Source code on GitHub"
+[221]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L204-L210 "Source code on GitHub"
 
-[222]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L241-L247 "Source code on GitHub"
+[222]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L223-L229 "Source code on GitHub"
 
-[223]: https://github.com/kopischke/JXA/blob/35cd2e434dd580973c4824fb0b123bee9494bf83/Libraries/TextParser.jxa#L260-L266 "Source code on GitHub"
+[223]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L241-L247 "Source code on GitHub"
+
+[224]: https://github.com/kopischke/JXA-Infusion/blob/69d6050e3d6dd28c313c6e9e1fb9d018e35d27cb/Libraries/TextParser.jxa#L260-L266 "Source code on GitHub"
